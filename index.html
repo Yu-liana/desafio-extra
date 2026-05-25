@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Desafío Web: Fibonacci y Números Primos</title>
+    <!-- Fuentes tipográficas con estilo mágico y tecnológico -->
+    <link href="https://googleapis.com" rel="stylesheet">
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+    <!-- Portada o encabezado -->
+    <header>
+        <h1 id="titulo-proyecto">Matemáticas del Futuro: Fibonacci y Números Primos</h1>
+        <p id="autor-proyecto">Desarrollado por: [YULIANA ANETTE SUXO VILLANUEVA]</p>
+    </header>
+
+    <main class="contenedor">
+        
+        <!-- Contexto del problema -->
+        <section class="tarjeta" id="contexto">
+            <h2>Contexto del Problema Real</h2>
+            <p>En el mundo de la ciberseguridad, los sistemas necesitan generar claves numéricas que no sigan patrones predecibles para evitar hackeos. Al combinar la secuencia de crecimiento natural de Fibonacci con la impenetrabilidad de los números primos, podemos identificar códigos altamente seguros y únicos en redes de comunicación digital.</p>
+        </section>
+
+        <!-- Explicación del algoritmo -->
+        <section class="tarjeta" id="algoritmo">
+            <h2>Explicación del Algoritmo</h2>
+            <p>La página solicita una cantidad de términos. Primero, genera la secuencia de Fibonacci sumando los dos números anteriores de forma sucesiva. Segundo, evalúa cada número generado mediante un ciclo para verificar si posee exactamente dos divisores (el 1 y sí mismo). Si cumple ambas condiciones, el sistema lo resalta como un código de alta seguridad.</p>
+        </section>
+
+        <!-- Formulario de entrada -->
+        <section class="tarjeta" id="interaccion">
+            <h2>Generador de Códigos de Seguridad</h2>
+            <form id="formulario-seguridad" onsubmit="event.preventDefault(); procesarDatos();">
+                <div class="grupo-input">
+                    <label for="cantidad">Cantidad de términos a evaluar:</label>
+                    <input type="number" id="cantidad" min="1" max="30" placeholder="Ej. 10" required>
+                </div>
+                <!-- Botón de ejecución -->
+                <button type="submit" id="btn-calcular">Generar y Verificar</button>
+            </form>
+        </section>
+
+        <!-- Resultado -->
+        <section class="tarjeta" id="bloque-resultado">
+            <h2>Resultados del Análisis</h2>
+            <div id="resultado">Aquí aparecerán tus códigos generados...</div>
+        </section>
+
+        <!-- Conclusión -->
+        <section class="tarjeta" id="conclusion">
+            <h2>Conclusión</h2>
+            <p>La matemática aplicada proporciona herramientas fundamentales para resolver problemas prácticos de protección de datos. Al automatizar la detección de números primos dentro de secuencias lógicas como Fibonacci, convertimos teorías abstractas en filtros de seguridad en tiempo real para aplicaciones web.</p>
+        </section>
+
+    </main>
+
+    <!-- Enlaces -->
+    <footer>
+        <div class="enlaces-proyecto">
+            <a href="https://github.com/Yu-liana/desafio-extra" id="link-repo" target="_blank">Repositorio Git</a>
+            <a href="https://github.io" id="link-web" target="_blank">Página Publicada</a>
+        </div>
+    </footer>
+
+    <script src="js/script.js"></script>
+</body>
+</html>

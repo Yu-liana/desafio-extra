@@ -1,0 +1,189 @@
+/* Configuración General - Fondo Negro */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    background-color: #0d0d0d;
+    color: #e0e0e0;
+    font-family: 'Comfortaa', cursive, sans-serif;
+    padding: 20px;
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+/* Encabezado Mágico y Genial */
+header {
+    text-align: center;
+    margin-bottom: 40px;
+    padding: 20px;
+}
+
+h1 {
+    font-family: 'Cinzel', serif;
+    color: #ff99cc; /* Rosa Pastel Neón */
+    font-size: 2.5rem;
+    text-shadow: 0 0 10px #ff99cc, 0 0 20px #ff3399;
+    margin-bottom: 10px;
+}
+
+h2 {
+    font-family: 'Cinzel', serif;
+    color: #99ffff; /* Celeste Pastel Neón */
+    font-size: 1.5rem;
+    text-shadow: 0 0 8px #99ffff;
+    margin-bottom: 15px;
+    border-bottom: 2px solid rgba(153, 255, 255, 0.2);
+    padding-bottom: 5px;
+}
+
+#autor-proyecto {
+    color: #cc99ff; /* Morado Pastel Neón */
+    font-size: 1.1rem;
+    text-shadow: 0 0 5px #cc99ff;
+}
+
+/* Contenedor y Tarjetas con Relieves Bonitos */
+.contenedor {
+    width: 100%;
+    max-width: 800px;
+    display: flex;
+    flex-direction: column;
+    gap: 30px;
+}
+
+.tarjeta {
+    background: rgba(20, 20, 20, 0.8);
+    border: 2px solid #cc99ff;
+    border-radius: 15px;
+    padding: 25px;
+    /* Relieve brillante neón hacia afuera y adentro */
+    box-shadow: 0 0 15px rgba(204, 153, 255, 0.4), inset 0 0 10px rgba(204, 153, 255, 0.2);
+    transition: transform 0.3s ease;
+}
+
+.tarjeta:hover {
+    transform: translateY(-5px);
+}
+
+p {
+    line-height: 1.6;
+    font-size: 0.95rem;
+    color: #e8e8e8;
+}
+
+/* Formulario e Inputs */
+.grupo-input {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+    margin-bottom: 20px;
+}
+
+label {
+    color: #ffff99; /* Amarillo Pastel Neón */
+    text-shadow: 0 0 5px #ffff99;
+    font-weight: bold;
+}
+
+input[type="number"] {
+    background: #1a1a1a;
+    border: 2px solid #ffff99;
+    border-radius: 8px;
+    padding: 12px;
+    color: #fff;
+    font-family: 'Comfortaa', sans-serif;
+    font-size: 1rem;
+    box-shadow: inset 0 0 5px rgba(255, 255, 153, 0.5);
+    outline: none;
+}
+
+input[type="number"]:focus {
+    border-color: #ff99cc;
+    box-shadow: 0 0 10px #ff99cc, inset 0 0 5px rgba(255, 153, 204, 0.5);
+}
+
+/* Botón de Ejecución */
+#btn-calcular {
+    width: 100%;
+    background: transparent;
+    border: 2px solid #99ff99; /* Verde Pastel Neón */
+    color: #99ff99;
+    font-family: 'Cinzel', serif;
+    font-size: 1.2rem;
+    font-weight: bold;
+    padding: 15px;
+    border-radius: 8px;
+    cursor: pointer;
+    text-shadow: 0 0 5px #99ff99;
+    box-shadow: 0 0 10px rgba(153, 255, 153, 0.3);
+    transition: all 0.3s ease;
+}
+
+#btn-calcular:hover {
+    background: #99ff99;
+    color: #0d0d0d;
+    box-shadow: 0 0 20px #99ff99;
+}
+
+/* Área de Resultados */
+#resultado {
+    background: #050505;
+    border: 1px dashed #99ffff;
+    border-radius: 8px;
+    padding: 15px;
+    min-height: 60px;
+    font-family: monospace;
+    font-size: 1.1rem;
+    white-space: pre-wrap;
+    color: #e0e0e0;
+}
+
+.item-secuencia {
+    display: inline-block;
+    margin: 5px;
+    padding: 5px 10px;
+    border-radius: 5px;
+    background: rgba(255, 255, 255, 0.05);
+}
+
+.es-primo {
+    color: #ff99cc;
+    font-weight: bold;
+    border: 1px solid #ff99cc;
+    box-shadow: 0 0 8px #ff99cc;
+}
+
+/* Enlaces y Pie de Página */
+footer {
+    margin-top: 50px;
+    margin-bottom: 20px;
+    text-align: center;
+}
+
+.enlaces-proyecto a {
+    color: #cc99ff;
+    text-decoration: none;
+    margin: 0 15px;
+    font-weight: bold;
+    text-shadow: 0 0 5px #cc99ff;
+    border-bottom: 1px solid transparent;
+    transition: all 0.3s ease;
+}
+
+.enlaces-proyecto a:hover {
+    color: #99ffff;
+    text-shadow: 0 0 8px #99ffff;
+    border-bottom: 1px solid #99ffff;
+}
+
+/* Diseño Responsivo */
+@media (max-width: 600px) {
+    h1 { font-size: 1.8rem; }
+    h2 { font-size: 1.2rem; }
+    .tarjeta { padding: 15px; }
+}
